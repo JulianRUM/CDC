@@ -1,0 +1,31 @@
+.flower-frame-wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#flower-frame {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+/* SVG Styles */
+#flower-frame .st0 { fill: #FFFFFF; }
+#flower-frame .st1 { fill: none; stroke: #215F7E; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+#flower-frame .st2 { fill: #64C1BB; }
+#flower-frame .st3 { fill: none; stroke: #21A5AF; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+#flower-frame .st4 { fill: none; stroke: #21A5AF; stroke-linecap: round; stroke-linejoin: round; }
+#flower-frame .st5 { fill: #FCD8C5; }
+#flower-frame .st6 { fill: #21A5AF; }
+#flower-frame .st7 { fill: none; stroke: #21A5AF; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+#flower-frame .st8 { fill: #F7A998; }
+#flower-frame .st9 { fill: #F3CE7F; }
+#flower-frame .st10 { fill: #14A4AE; }
+#flower-frame .st11 { fill: #61BFBA; }
+#flower-frame .st12 { fill: #FDD9C6; }
+#flower-frame .st13 { fill: none; stroke: #FFFFFF; stroke-linecap: round; stroke-linejoin: round; }
+#flower-frame .st14 { display: none; fill: #FFFFFF; }
